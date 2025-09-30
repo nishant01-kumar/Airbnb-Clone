@@ -1,18 +1,11 @@
-<!-- Save as favicon.svg -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="64" height="64" role="img" aria-label="Travel Favicon">
-  <defs>
-    <linearGradient id="gradF" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e90ff"></stop>
-      <stop offset="100%" stop-color="#00c6ff"></stop>
-    </linearGradient>
-  </defs>
+<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle globe -->
+  <circle cx="30" cy="30" r="25" stroke="#FF385C" stroke-width="4" fill="none"/>
 
-  <!-- Background -->
-  <rect width="100" height="100" rx="20" fill="url(#gradF)"></rect>
-  
-  <!-- Pin -->
-  <path d="M50 20C36 20 26 30 26 44c0 14 14 30 24 40 10-10 24-26 24-40 0-14-10-24-24-24z" fill="#ffffff"></path>
-  
-  <!-- Circle inside -->
-  <circle cx="50" cy="44" r="8" fill="url(#gradF)"></circle>
+  <!-- W inside -->
+  <path d="M15 25 L22 40 L30 20 L38 40 L45 25" 
+        stroke="#FF385C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Airplane -->
+  <path d="M32 8 L42 14 L35 15 L38 22 Z" fill="#FF385C"/>
 </svg>
